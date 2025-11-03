@@ -47,9 +47,7 @@ const Home = () => {
       <HeroSection />
       
       <div className="space-y-8 md:space-y-12 pb-12 md:pb-20 relative z-10">
-        <div className="-mt-20 md:-mt-32">
-          <ContinueWatching />
-        </div>
+        <ContinueWatching />
         
         <GenreFilter selectedGenre={selectedGenre} onGenreChange={setSelectedGenre} />
         

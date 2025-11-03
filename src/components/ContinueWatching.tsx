@@ -49,7 +49,7 @@ const ContinueWatching = () => {
   if (!user || watchHistory.length === 0) return null;
 
   return (
-    <div className="px-4 md:px-8 space-y-4">
+    <div className="-mt-20 md:-mt-32 px-4 md:px-8 space-y-4">
       <h2 className="text-xl md:text-2xl font-bold">Continue Watching</h2>
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 md:gap-4">
         {watchHistory.map((item) => (
